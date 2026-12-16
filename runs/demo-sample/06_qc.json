@@ -1,0 +1,18 @@
+{
+  "0": {
+    "qc_pass": true,
+    "qc_notes": "facts verified against site fetch"
+  },
+  "1": {
+    "qc_pass": true,
+    "qc_notes": "facts verified against site fetch"
+  },
+  "2": {
+    "qc_pass": true,
+    "qc_notes": "thin site: broad copy, no specifics invented"
+  },
+  "3": {
+    "qc_pass": true,
+    "qc_notes": "facts verified against site fetch"
+  }
+}

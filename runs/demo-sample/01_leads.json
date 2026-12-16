@@ -1,0 +1,42 @@
+[
+  {
+    "lead_id": 0,
+    "website": "https://northpeak-hr.example",
+    "company_name": "Northpeak HR",
+    "email": "dana@northpeak-hr.example",
+    "first_name": "Dana",
+    "last_name": "Whitfield",
+    "website_blank": false,
+    "company_description": null
+  },
+  {
+    "lead_id": 1,
+    "website": "https://ferrolabs.example",
+    "company_name": "Ferro Labs",
+    "email": "marco@ferrolabs.example",
+    "first_name": "Marco",
+    "last_name": "Iles",
+    "website_blank": false,
+    "company_description": null
+  },
+  {
+    "lead_id": 2,
+    "website": "https://tallyroute.example",
+    "company_name": "TallyRoute",
+    "email": "priya@tallyroute.example",
+    "first_name": "Priya",
+    "last_name": "Sandhu",
+    "website_blank": false,
+    "company_description": null
+  },
+  {
+    "lead_id": 3,
+    "website": "https://claimwise.example",
+    "company_name": "ClaimWise",
+    "email": "owen@claimwise.example",
+    "first_name": "Owen",
+    "last_name": "Graves",
+    "website_blank": false,
+    "company_description": null
+  }
+]

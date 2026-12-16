@@ -12,7 +12,9 @@ entry stays `new` until `mark-handled`.
 import json, sys, os, time, argparse
 from pathlib import Path
 
-INBOX = Path(os.environ.get("ATLAS_INBOX", "/root/.agency/inbox"))
+ATLAS_HOME = os.environ.get("ATLAS_HOME", os.path.expanduser("~/.atlas"))
+
+INBOX = Path(os.environ.get("ATLAS_INBOX", os.path.join(ATLAS_HOME, "inbox")))
 KINDS = ("intake", "question", "feedback", "instruction")
 
 def _now():

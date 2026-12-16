@@ -1,0 +1,26 @@
+{
+  "0": {
+    "status": "qualified",
+    "assigned_tier": "managed-outreach",
+    "confidence_score": 82,
+    "personalization": "specific"
+  },
+  "1": {
+    "status": "qualified",
+    "assigned_tier": "managed-outreach",
+    "confidence_score": 76,
+    "personalization": "specific"
+  },
+  "2": {
+    "status": "qualified",
+    "assigned_tier": "managed-outreach",
+    "confidence_score": 41,
+    "personalization": "broad"
+  },
+  "3": {
+    "status": "qualified",
+    "assigned_tier": "managed-outreach",
+    "confidence_score": 79,
+    "personalization": "specific"
+  }
+}

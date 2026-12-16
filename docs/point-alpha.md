@@ -18,7 +18,7 @@ git checkout point-alpha
 
 ## Return to point-alpha (runtime state — only if you also want to drop the split)
 ```
-rm -rf /root/.agency/routing.json /root/.agency/deliveries /root/.agency/inbox
+rm -rf ~/.atlas/routing.json ~/.atlas/deliveries ~/.atlas/inbox
 ```
 (These did not exist at point alpha. The runqueue ledger under `runs/*/state.json`
 is NOT touched by the split and is not rolled back.)
@@ -26,5 +26,5 @@ is NOT touched by the split and is not rolled back.)
 ## In-flight state at point-alpha (do not disturb)
 Drew's Umbrella run was mid-flight: `Umbrella-w03` (running, stage 4),
 `Umbrella-w04` (running, stage 1), `Umbrella-w05..w08` (queued). Full runqueue
-snapshot: `/root/.agency/point-alpha-runqueue.txt`. The split was built AROUND
+snapshot: `~/.atlas/point-alpha-runqueue.txt`. The split was built AROUND
 this run and did not alter its state.

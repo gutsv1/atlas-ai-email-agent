@@ -16,7 +16,9 @@ idempotent and `list --status ready` returns empty once posted.
 import json, sys, os, time, argparse
 from pathlib import Path
 
-LEDGER = Path(os.environ.get("ATLAS_LEDGER", "/root/.agency/deliveries"))
+ATLAS_HOME = os.environ.get("ATLAS_HOME", os.path.expanduser("~/.atlas"))
+
+LEDGER = Path(os.environ.get("ATLAS_LEDGER", os.path.join(ATLAS_HOME, "deliveries")))
 STATUS = ("ready", "posting", "posted")
 
 def _now():

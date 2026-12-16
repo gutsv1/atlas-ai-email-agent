@@ -1,0 +1,56 @@
+{
+  "0": {
+    "url": "https://northpeak-hr.example",
+    "status": "ok",
+    "pages": [
+      "/",
+      "/careers",
+      "/integrations",
+      "/case-studies"
+    ],
+    "facts": [
+      "Product page: 'Scheduling for multi-site dental groups' (launched this quarter)",
+      "Case studies page: 3 case studies, all single-location clinics"
+    ]
+  },
+  "1": {
+    "url": "https://ferrolabs.example",
+    "status": "ok",
+    "pages": [
+      "/",
+      "/careers",
+      "/integrations",
+      "/case-studies"
+    ],
+    "facts": [
+      "Careers page: 2 open SDR roles, 'selling to plant managers'",
+      "Homepage: automated QA inspection for manufacturing lines"
+    ]
+  },
+  "2": {
+    "url": "https://tallyroute.example",
+    "status": "thin",
+    "pages": [
+      "/",
+      "/careers"
+    ],
+    "facts": [
+      "Single landing page: 'Route costing for small carriers'",
+      "No case studies, no team page"
+    ]
+  },
+  "3": {
+    "url": "https://claimwise.example",
+    "status": "ok",
+    "pages": [
+      "/",
+      "/careers",
+      "/integrations",
+      "/case-studies"
+    ],
+    "facts": [
+      "Integrations page: 3 agency management systems listed",
+      "Blog: 'Why independent agencies are our 2027 focus'"
+    ]
+  }
+}

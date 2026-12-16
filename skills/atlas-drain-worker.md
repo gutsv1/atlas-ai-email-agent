@@ -7,7 +7,7 @@ cannot leak progress and you cannot fork by chatting with an AM.
 
 ## Role detection (read once at the top of every turn)
 You are the worker iff your session title is "Atlas - List Processing" or your
-session id equals `worker_session` in /root/.agency/routing.json. If you are NOT
+session id equals `worker_session` in ~/.atlas/routing.json. If you are NOT
 the worker, ignore everything after this line — this skill is not yours.
 
 ## The loop (one iteration = one turn)

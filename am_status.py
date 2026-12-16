@@ -8,14 +8,17 @@ deliveries ledger (ready-to-post) + inbox (new items). Never mutates anything.
     am_status.py <am_id>       # one AM, JSON
     am_status.py --all         # every AM, JSON
 """
+import os
 import json, sys
 from pathlib import Path
 
+ATLAS_HOME = os.environ.get("ATLAS_HOME", os.path.expanduser("~/.atlas"))
+
 REPO = Path(__file__).resolve().parent
 RUNS = REPO / "runs"
-LEDGER = Path("/root/.agency/deliveries")
-INBOX = Path("/root/.agency/inbox")
-ROUTING = Path("/root/.agency/routing.json")
+LEDGER = Path(os.path.join(ATLAS_HOME, "deliveries"))
+INBOX = Path(os.path.join(ATLAS_HOME, "inbox"))
+ROUTING = Path(os.path.join(ATLAS_HOME, "routing.json"))
 
 STAGE_LABEL = {
     0: "queued", 1: "ingest", 2: "research", 3: "classify",

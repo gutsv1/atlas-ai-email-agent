@@ -13,8 +13,9 @@ Behavior:
   - --public: sets the sheet link-share to "anyone with the link can view".
   - Prints the sheet URL on success.
 
-Key file: /root/.agency/gdrive-key.json (service account). Never committed.
+Key file: ~/.atlas/gdrive-key.json (service account). Never committed.
 """
+import os
 import argparse
 import csv
 import sys
@@ -24,11 +25,13 @@ from google.oauth2.service_account import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
+ATLAS_HOME = os.environ.get("ATLAS_HOME", os.path.expanduser("~/.atlas"))
+
 SCOPES = [
     "https://www.googleapis.com/auth/spreadsheets",
     "https://www.googleapis.com/auth/drive",
 ]
-KEY_FILE = "/root/.agency/gdrive-key.json"
+KEY_FILE = os.path.join(ATLAS_HOME, "gdrive-key.json")
 
 # Columns whose content should always be fully legible via generous width + wrap.
 LONG_TEXT_HINTS = ("email", "subject", "company", "description", "offer",

@@ -1,0 +1,34 @@
+{
+  "0": {
+    "business_type": "HR software for clinics",
+    "top_opportunity": "Just launched a scheduling module for multi-site dental groups; their case studies only show single clinics",
+    "facts": [
+      "Product page: 'Scheduling for multi-site dental groups' (launched this quarter)",
+      "Case studies page: 3 case studies, all single-location clinics"
+    ]
+  },
+  "1": {
+    "business_type": "QA automation for manufacturers",
+    "top_opportunity": "Hiring two SDRs per their careers page while selling into plant managers",
+    "facts": [
+      "Careers page: 2 open SDR roles, 'selling to plant managers'",
+      "Homepage: automated QA inspection for manufacturing lines"
+    ]
+  },
+  "2": {
+    "business_type": "logistics software",
+    "top_opportunity": "Site is thin (one landing page); only clear fact is route costing for small carriers",
+    "facts": [
+      "Single landing page: 'Route costing for small carriers'",
+      "No case studies, no team page"
+    ]
+  },
+  "3": {
+    "business_type": "claims software for independent agencies",
+    "top_opportunity": "New integration page lists three agency management systems; blog says independent agencies are the focus for 2027",
+    "facts": [
+      "Integrations page: 3 agency management systems listed",
+      "Blog: 'Why independent agencies are our 2027 focus'"
+    ]
+  }
+}

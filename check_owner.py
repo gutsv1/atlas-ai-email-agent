@@ -5,17 +5,20 @@ Reads the owner passphrase from an out-of-repo secret file and compares it to a
 value supplied on stdin (constant-time). Exits 0 on match, 1 on mismatch,
 2 if the secret file is missing.
 
-The secret lives at /root/.agency/owner_passphrase (chmod 600, never committed,
+The secret lives at ~/.atlas/owner_passphrase (chmod 600, never committed,
 never stored in memory or the system prompt). This script holds no secret and is
 safe to version.
 
 Usage:
     printf '%s' '<passphrase>' | python3 check_owner.py && echo OWNER || echo NOT_OWNER
 """
+import os
 import hmac
 import sys
 
-SECRET_PATH = "/root/.agency/owner_passphrase"
+ATLAS_HOME = os.environ.get("ATLAS_HOME", os.path.expanduser("~/.atlas"))
+
+SECRET_PATH = os.path.join(ATLAS_HOME, "owner_passphrase")
 
 
 def main() -> int:

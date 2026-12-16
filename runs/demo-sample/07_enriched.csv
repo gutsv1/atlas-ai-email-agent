@@ -1,13 +1,13 @@
-First Name,Last Name,Title,Email,Company Name,Company Website,Industry,Employee Count,Lead City,Lead State,Lead Country,status,disqualify_reason,business_type,confidence_score,top_opportunity,campaign_angle,offer,subject,email_1,email_2,email_3,email_4,qc_pass,qc_notes
-Dana,Whitfield,VP of Sales,dana@northpeak-hr.example,Northpeak HR,https://northpeak-hr.example,computer software,85,Denver,Colorado,United States,qualified,,HR software for clinics,82,Just launched a scheduling module for multi-site dental groups; their case studies only show single clinics,New multi-site product needs pipeline from a buyer they have no case studies for yet,managed-outreach,Multi-site dental groups,"Hi Dana,
+email_1,email_2,email_3,email_4,subject,First Name,Last Name,Title,Email,Company Name,Company Website,Industry,Employee Count,Lead City,Lead State,Lead Country,status,business_type,top_opportunity,campaign_angle,offer,qc_notes
+"Hi Dana,
 
-Saw Northpeak just launched scheduling for multi-site dental groups.
+Saw you just launched scheduling for multi-site dental groups.
 
-Your case studies are all single clinics though, so that buyer probably doesn't know you yet.
+Your case studies are all single clinics, so that buyer may not know you yet.
 
 We write and send the outreach that gets you in front of them.
 
-Worth a quick look at a sample sequence for that niche?
+Worth a look at a sample sequence?
 
 Best,","Hi Dana,
 
@@ -21,24 +21,24 @@ Best,","Hi Dana,
 
 Quick thought on the new module.
 
-A short list of 300 groups with 5+ locations is usually enough to see if the message lands.
+A list of 300 groups with 5+ locations is enough to test the message.
 
-Happy to put that list together first.
+Happy to build that first.
 
 Best,","Hi Dana,
 
 I'll leave it here for now.
 
-If multi-site pipeline becomes a priority, just reply and I'll send the sample.
+If this becomes a priority, just reply.
 
-Best,",true,facts verified against site fetch
-Marco,Iles,Head of Sales,marco@ferrolabs.example,Ferro Labs,https://ferrolabs.example,computer software,140,Austin,Texas,United States,qualified,,QA automation for manufacturers,76,Hiring two SDRs per their careers page while selling into plant managers,Outbound to plant managers without waiting on two new SDR hires,managed-outreach,Before the SDR hires,"Hi Marco,
+Best,",Multi-site dental groups,Dana,Whitfield,VP of Sales,dana@northpeak-hr.example,Northpeak HR,https://northpeak-hr.example,computer software,85,Denver,Colorado,United States,qualified,HR software for clinics,Just launched a scheduling module for multi-site dental groups; their case studies only show single clinics,New multi-site product needs pipeline from a buyer they have no case studies for yet,managed-outreach,facts verified against site fetch
+"Hi Marco,
 
-Noticed Ferro Labs is hiring two SDRs to reach plant managers.
+Noticed you're hiring two SDRs to reach plant managers.
 
-That usually means three months before the first booked call.
+That usually means months before the first booked call.
 
-We can run the outreach in the meantime, so the new hires start with warm replies.
+We can run outreach in the meantime, so the new hires start with warm replies.
 
 Open to seeing how that would look?
 
@@ -54,7 +54,7 @@ Best,","Hi Marco,
 
 One more angle.
 
-We could start with the plants already using a competitor's inspection tool, since they know the problem.
+We could start with plants already using a rival inspection tool.
 
 Want that list?
 
@@ -64,16 +64,16 @@ No worries if the timing is off.
 
 Reply anytime and I'll pick this back up.
 
-Best,",true,facts verified against site fetch
-Priya,Sandhu,Founder,priya@tallyroute.example,TallyRoute,https://tallyroute.example,logistics software,32,Chicago,Illinois,United States,qualified,,logistics software,41,Site is thin (one landing page); only clear fact is route costing for small carriers,"Broad: small-carrier pipeline, no invented specifics",managed-outreach,Small carrier pipeline,"Hi Priya,
+Best,",Before the SDR hires,Marco,Iles,Head of Sales,marco@ferrolabs.example,Ferro Labs,https://ferrolabs.example,computer software,140,Austin,Texas,United States,qualified,QA automation for manufacturers,Hiring two SDRs per their careers page while selling into plant managers,Outbound to plant managers without waiting on two new SDR hires,managed-outreach,facts verified against site fetch
+"Hi Priya,
 
-Looks like TallyRoute helps small carriers price their routes.
+Looks like you help small carriers price their routes.
 
 Finding those owners is hard, since most aren't on LinkedIn.
 
-We build those lists from public carrier data and write the outreach for you.
+We build those lists from public carrier data and write the outreach.
 
-Would a sample list be useful?
+Would a sample list help?
 
 Best,","Hi Priya,
 
@@ -97,12 +97,12 @@ I'll close the loop here.
 
 If you want the sample list later, just reply.
 
-Best,",true,"thin site: broad copy, no specifics invented"
-Owen,Graves,Director of Sales,owen@claimwise.example,ClaimWise,https://claimwise.example,insurance software,110,Columbus,Ohio,United States,qualified,,claims software for independent agencies,79,New integration page lists three agency management systems; blog says independent agencies are the focus for 2027,Reach independent agencies on the three supported systems first,managed-outreach,Agencies on your integrations,"Hi Owen,
+Best,",Small carrier pipeline,Priya,Sandhu,Founder,priya@tallyroute.example,TallyRoute,https://tallyroute.example,logistics software,32,Chicago,Illinois,United States,qualified,logistics software,Site is thin (one landing page); only clear fact is route costing for small carriers,"Broad: small-carrier pipeline, no invented specifics",managed-outreach,"thin site: broad copy, no specifics invented"
+"Hi Owen,
 
 Your new integrations page lists three agency management systems.
 
-Independent agencies already on those are the easiest first yes for ClaimWise.
+Agencies already on those are the easiest first yes.
 
 We can find them and run the outreach, so your team only takes the calls.
 
@@ -118,9 +118,9 @@ Want a sample?
 
 Best,","Hi Owen,
 
-Saw the 2027 focus on independent agencies in your blog.
+Saw the 2027 focus on independent agencies.
 
-A small first batch would show which of the three systems converts best.
+A small first batch would show which system converts best.
 
 Happy to scope it.
 
@@ -130,4 +130,4 @@ Last note from me.
 
 Reply whenever you want the list and I'll get it moving.
 
-Best,",true,facts verified against site fetch
+Best,",Agencies on your integrations,Owen,Graves,Director of Sales,owen@claimwise.example,ClaimWise,https://claimwise.example,insurance software,110,Columbus,Ohio,United States,qualified,claims software for independent agencies,New integration page lists three agency management systems; blog says independent agencies are the focus for 2027,Reach independent agencies on the three supported systems first,managed-outreach,facts verified against site fetch

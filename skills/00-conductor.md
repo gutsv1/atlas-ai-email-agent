@@ -190,7 +190,7 @@ python3 gdrive_publish.py runs/<batch>/<final-excluded>.csv \
 - The FIRST call creates a new public spreadsheet (tab "Sheet1" = the leads). The SECOND call adds the exclusions as a second tab on the SAME spreadsheet. Capture the spreadsheet id from the first call's `spreadsheet_id:` output line.
 - **Always normal (plain) formatting — never pass `--format sample`, for ANY sheet.** Default column widths, `OVERFLOW_CELL`, no wrap. Even a small review sample stays normal. (Owner 2026-10-01: sample formatting looked poor; keep everything normal.)
 - The CSV is still produced and attached for the agency upload (the sheet is for review, the CSV is what gets uploaded as a campaign).
-- The gdrive key lives at `/root/.agency/gdrive-key.json` (service account `sheets-bot@your-project.iam.gserviceaccount.com`); it has 0 personal Drive storage and must create files in the Shared Drive via `--drive-id`, never in its own root.
+- The gdrive key lives at `~/.atlas/gdrive-key.json` (service account `sheets-bot@your-project.iam.gserviceaccount.com`); it has 0 personal Drive storage and must create files in the Shared Drive via `--drive-id`, never in its own root.
 
 **Completion message = strict template, nothing else.** Exactly this shape:
 - Line 1: the outcome in one sentence ("The <client> run is complete.").

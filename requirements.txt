@@ -1,0 +1,8 @@
+# Deterministic checks (email_checks, validate_emails, export, waves, runqueue) need only the Python standard library.
+# Live research and delivery need:
+requests>=2.31
+urllib3>=2
+playwright>=1.45        # then: python -m playwright install chromium
+gspread>=6
+google-auth>=2.29
+google-api-python-client>=2.120

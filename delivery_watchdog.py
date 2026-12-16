@@ -27,13 +27,16 @@ Output lines are machine-parseable, one per stale delivery:
 """
 from __future__ import annotations
 
+import os
 import argparse
 import json
 import sys
 import time
 from pathlib import Path
 
-LEDGER = Path("/root/.agency/deliveries")
+ATLAS_HOME = os.environ.get("ATLAS_HOME", os.path.expanduser("~/.atlas"))
+
+LEDGER = Path(os.path.join(ATLAS_HOME, "deliveries"))
 CLIENTS = Path(__file__).resolve().parent / "clients.json"
 STATE_FILE = Path(
     str(Path(__file__).resolve().parent / "runs" / ".delivery_watchdog_state.json")

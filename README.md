@@ -50,25 +50,46 @@ flowchart LR
 - In one qualification run, **87 of 100 leads** qualified and 261 emails passed QC.
 - About **18 seconds per lead** end to end. 5 lists run at once with zero errors in load tests (`docs/llm-concurrency-benchmark.md`).
 
-## Try it with the sample data
+## Try it in 30 seconds (offline, no API keys)
 
-Requires Python 3.10+.
+Requires Python 3.10+. Nothing to install for the demo.
 
 ```bash
-# 1. Run the delivery gate on the fictional sample output
-python3 validate_emails.py runs/demo-sample/07_enriched.csv --profile runs/demo-sample/campaign_profile.json
-# validate_emails: 4 leads, 0 rows with hard failures, 0 hard failure(s), 3 warning(s)
-
-# 2. Resolve a client name the way intake does
-python3 resolve_client.py "Demo SaaS"        # -> demo-saas
-
-# 3. See the AM roster and run status
-python3 am_status.py
+git clone https://github.com/gutsv1/atlas-ai-email-agent && cd atlas-ai-email-agent
+./demo.sh
 ```
 
-Look at `runs/demo-sample/07_enriched.csv` for the shape of a finished run: the research note (`top_opportunity`) sits next to the email line it became.
+`demo.sh` replays a finished, fictional 4-lead run through the deterministic half of the pipeline: it shows what research found on each site, runs the stage 5 email gate, the cross-lead collision gate, the stage 7 export and the delivery validator, then prints a finished email. Expected end of output:
 
-The LLM stages (2 to 6) are written as agent skills in `skills/` and run on an agent runtime that supports skills and sub-agents. The deterministic parts (fetching, waves, queue, checks, export) are plain Python in this folder.
+```
+validate_emails: 4 leads, 0 rows with hard failures, 0 hard failure(s), 0 warning(s)
+
+Subject: Multi-site dental groups
+
+Hi Dana,
+
+Saw you just launched scheduling for multi-site dental groups.
+
+Your case studies are all single clinics, so that buyer may not know you yet.
+...
+```
+
+Every stage's artifact is in `runs/demo-sample/` (`00_raw.csv` through `07_enriched.csv`), so you can see exactly what each stage hands to the next. Note how lead 2 has a thin website: it is scored for broad copy and its emails make no specific claims.
+
+Other things you can run:
+
+```bash
+python3 resolve_client.py "Demo SaaS"   # client lookup used at intake -> demo-saas
+python3 am_status.py                    # AM roster and run status as JSON
+```
+
+## Running it for real
+
+1. `pip install -r requirements.txt && python -m playwright install chromium`
+2. Write a client profile in `profiles/` (schema: `campaign_profile.example.json`).
+3. Load the skills in `skills/` into an agent runtime that supports skills and sub-agents, and give it a leads CSV: "run the full list for demo-saas". The conductor skill drives stages 1 to 7 and calls the Python tools above at each step.
+4. Research alone can be run directly: `python3 fetch.py --input runs/<batch>/01_leads.json --output runs/<batch>/02_fetch.json`.
+5. Optional Google Sheet delivery: put a service-account key at `~/.atlas/gdrive-key.json` (or set `ATLAS_HOME`).
 
 ## Stack
 

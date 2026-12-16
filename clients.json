@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "generated_at": "2026-10-05T00:00:00Z",
+  "note": "Client roster: AM ownership, onboarding state and last-run state. Sample data only: every AM and client below is fictional. The 7-stage engine is identical across all clients; only profiles/<client_id>.json varies.",
+  "ams": [
+    {
+      "id": "alex",
+      "name": "Alex Morgan",
+      "channel": "#am-alex",
+      "session": "<SESSION_ID>"
+    },
+    {
+      "id": "blake",
+      "name": "Blake Rivera",
+      "channel": "#am-blake",
+      "session": "<SESSION_ID>"
+    }
+  ],
+  "clients": [
+    {
+      "client_id": "demo-saas",
+      "org_name": "Demo SaaS Co",
+      "aliases": [
+        "Demo SaaS",
+        "DemoSaaS"
+      ],
+      "niche": "B2B SaaS selling managed outbound to sales teams",
+      "am": "alex",
+      "status": "sample",
+      "onboarding": {
+        "worksheet": true,
+        "profile": true,
+        "sample": true,
+        "am_approved": false
+      },
+      "profile_path": "profiles/demo-saas.json",
+      "last_run": {
+        "batch": "demo-sample",
+        "at": "2026-10-01",
+        "status": "complete"
+      },
+      "lead_pool": null,
+      "notes": "Fictional demo client. 4-lead sample in runs/demo-sample/."
+    },
+    {
+      "client_id": "acme-tax",
+      "org_name": "Acme Tax Credits",
+      "aliases": [
+        "Acme Tax",
+        "Acme"
+      ],
+      "niche": "R&D tax credit claims for manufacturers",
+      "am": "blake",
+      "status": "onboarding",
+      "onboarding": {
+        "worksheet": true,
+        "profile": false,
+        "sample": false,
+        "am_approved": false
+      },
+      "profile_path": "profiles/acme-tax.json",
+      "last_run": null,
+      "lead_pool": null,
+      "notes": "Fictional demo client awaiting profile."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "client_id": "demo-saas",
+  "lifecycle": {
+    "created_at": "2026-10-01T00:00:00Z",
+    "last_used": "2026-10-01T00:00:00Z",
+    "expire_after_days": 180
+  },
+  "quirks": {
+    "notes": [
+      "Buyers are sales leaders at 30 to 200 person B2B software companies; keep lines short and scannable."
+    ],
+    "dont": [
+      "No pricing in any email",
+      "Never mention 'AI' in copy"
+    ]
+  },
+  "copy_memory": {
+    "historical": [],
+    "templates": []
+  },
+  "sender": {
+    "org_name": "Demo Agency",
+    "short_name": "Demo Agency",
+    "sign_off_name": null,
+    "voice": "plain, direct, consultant-like; no jargon; never salesy",
+    "program_gloss": "managed outbound",
+    "program_short": "outbound",
+    "work_types": "pipeline building, SDR hiring, outbound to new segments",
+    "communication_style": "short scannable lines",
+    "what_we_do": "We run managed outbound prospecting that turns a cold list into booked meetings.",
+    "who_we_are": "A team that writes and sends the outreach for you, so your people only talk to prospects who already said yes."
+  },
+  "audience": {
+    "description": "Each client's ideal buyers, across industries. This changes per client.",
+    "buyer_trigger": "What makes these buyers move: a known, recurring pain we can name in the first line.",
+    "industries": "any"
+  },
+  "research": {
+    "assessment": {},
+    "opportunity_prompt": "The sharpest angle relevant to this client's offer, grounded in what the lead's site actually says."
+  },
+  "offers": [
+    {
+      "id": "managed-outreach",
+      "internal_label": "Demo Agency Managed Outreach",
+      "proof_asset": "a sample outbound sequence written for your niche",
+      "deliverables": [
+        "Researched prospect list",
+        "Personalized multi-touch email sequence",
+        "Reply handling and meeting booking"
+      ],
+      "value_prop": "Your team stops cold-calling and only talks to buyers who already raised their hand.",
+      "who_its_for": "B2B teams that want a full outbound motion without hiring SDRs"
+    }
+  ],
+  "qc": {
+    "internal_names": [
+      "Demo Agency",
+      "Demo Agency Managed Outreach",
+      "Managed Outreach"
+    ],
+    "no_our_pricing": true,
+    "no_ad_spend_minimums": false
+  },
+  "output": {
+    "segment_column": "assigned_tier",
+    "research_columns": [
+      "business_type"
+    ]
+  }
+}

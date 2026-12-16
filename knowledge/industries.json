@@ -1,0 +1,328 @@
+{
+  "_note": "the agency industry knowledge base. ENGINE-LEVEL reference, keyed by industry slug. Holds the reusable 'feel for what makes sense where': what the prospect's work actually looks like in each industry (technical/R&D for industrial clients, day-to-day operations for B2C clients like restaurants), and how to say it naturally in cold email. Shared across ALL clients — never hardcode any of this into a skill. A client profile may override work_types via sender.work_types. Grow this file as new industries show up.",
+  "industries": {
+    "oil_gas": {
+      "label": "Oil & Gas",
+      "work_types": [
+        "engineering and process development",
+        "drilling and completion technology",
+        "equipment design and fabrication",
+        "field automation and instrumentation"
+      ],
+      "rnd_signals": [
+        "custom equipment, sand/water storage and delivery systems, frac and well technology",
+        "CO2 capture, midstream infrastructure, pipeline and flow monitoring",
+        "automation, safety systems, logistics optimization"
+      ],
+      "angle_examples": [
+        "<Company> designs and builds <custom equipment/systems> for <basin/field operations>.",
+        "<Company> is pushing the technical limits of <extraction/transport/storage>."
+      ]
+    },
+    "mining": {
+      "label": "Mining",
+      "work_types": [
+        "process development and metallurgy",
+        "extraction and material-handling engineering",
+        "exploration and geotechnical technology"
+      ],
+      "rnd_signals": [
+        "ore processing, mineral extraction, leaching and separation processes",
+        "exploration tech, drilling programs, geotechnical modeling",
+        "tailings management, automation, remote operations"
+      ],
+      "angle_examples": [
+        "<Company> is developing <extraction/processing method> for <commodity/ore>.",
+        "<Company> runs <exploration/drilling program> that is real technical work."
+      ]
+    },
+    "construction": {
+      "label": "Construction",
+      "work_types": [
+        "engineering and fabrication",
+        "process and systems development",
+        "material and building-system innovation"
+      ],
+      "rnd_signals": [
+        "custom fabrication, modular/prefab systems, structural engineering",
+        "new building methods, materials testing, site-safety systems",
+        "heavy industrial construction, equipment builds"
+      ],
+      "angle_examples": [
+        "<Company> designs and builds <custom structures/systems>.",
+        "<Company> is developing <new method/system> that goes beyond standard practice."
+      ]
+    },
+    "manufacturing": {
+      "label": "Manufacturing / Industrial / Machinery",
+      "work_types": [
+        "product design and engineering",
+        "fabrication and manufacturing-process development",
+        "automation and controls engineering"
+      ],
+      "rnd_signals": [
+        "custom machines, tooling, equipment design and testing",
+        "new or improved production processes, automation, quality systems",
+        "prototyping, materials engineering, embedded/controls work"
+      ],
+      "angle_examples": [
+        "<Company> designs and builds <custom equipment/product>.",
+        "<Company> is engineering <new product/process> and improving how it's made."
+      ]
+    },
+    "chemicals": {
+      "label": "Chemicals / Materials",
+      "work_types": [
+        "process and formulation development",
+        "materials and chemistry engineering",
+        "scale-up and production-process innovation"
+      ],
+      "rnd_signals": [
+        "new formulations, synthesis routes, catalysts, specialty materials",
+        "pilot plants, scale-up, process optimization",
+        "testing, quality, and regulatory-driven development work"
+      ],
+      "angle_examples": [
+        "<Company> is developing <new formulation/material/process>.",
+        "<Company> does <formulation/scale-up> work that is genuine technical development."
+      ]
+    },
+    "environmental_services": {
+      "label": "Environmental Services / Cleantech",
+      "work_types": [
+        "process and remediation engineering",
+        "emissions and waste-treatment technology",
+        "clean-energy and efficiency development"
+      ],
+      "rnd_signals": [
+        "remediation, water/air treatment, waste processing",
+        "carbon capture, emissions reduction, energy-efficiency projects",
+        "environmental monitoring and compliance technology"
+      ],
+      "angle_examples": [
+        "<Company> is engineering <treatment/capture/clean-energy system>.",
+        "<Company> builds <remediation/treatment tech> that is real process development."
+      ]
+    },
+    "utilities": {
+      "label": "Utilities / Energy Infrastructure",
+      "work_types": [
+        "engineering and process development",
+        "grid and infrastructure technology",
+        "monitoring and automation systems"
+      ],
+      "rnd_signals": [
+        "generation, transmission, storage, and grid-modernization projects",
+        "smart-grid, metering, monitoring, and automation",
+        "renewables integration and infrastructure engineering"
+      ],
+      "angle_examples": [
+        "<Company> is building <infrastructure/system> at scale.",
+        "<Company> is developing <grid/storage/generation> technology."
+      ]
+    },
+    "software_saas": {
+      "label": "Software / SaaS",
+      "work_types": [
+        "software and algorithm development",
+        "platform and systems engineering",
+        "AI and data-infrastructure development"
+      ],
+      "rnd_signals": [
+        "proprietary platform, algorithms, ML/AI models, data pipelines",
+        "novel integrations, scaling challenges, performance engineering",
+        "new product development, technical debt into new architecture"
+      ],
+      "angle_examples": [
+        "<Company> is building <a proprietary platform/model>.",
+        "<Company> is doing real <software/algorithm> development."
+      ]
+    },
+    "healthcare_medtech": {
+      "label": "Healthcare / Medtech / Biotech",
+      "work_types": [
+        "device and diagnostic engineering",
+        "clinical and laboratory process development",
+        "software and data-science development"
+      ],
+      "rnd_signals": [
+        "medical devices, diagnostics, imaging, instruments",
+        "lab processes, assays, clinical software, bioinformatics",
+        "regulatory-driven design and testing work"
+      ],
+      "angle_examples": [
+        "<Company> is developing <device/diagnostic/tool>.",
+        "<Company> does <clinical/lab/software> work that is genuine technical development."
+      ]
+    },
+    "ecommerce": {
+      "label": "Ecommerce / Retail",
+      "work_types": [
+        "storefront and logistics-system development",
+        "software and integration engineering"
+      ],
+      "rnd_signals": [
+        "custom storefronts, integrations, logistics/fulfillment software",
+        "internal tooling, automation, data systems"
+      ],
+      "angle_examples": [
+        "<Company> is building <storefront/logistics/tooling>."
+      ]
+    },
+    "consulting": {
+      "label": "Consulting / Professional Services",
+      "work_types": [
+        "technical and engineering consulting",
+        "proprietary methodology and tool development"
+      ],
+      "rnd_signals": [
+        "specialized engineering/technical advisory work",
+        "in-house tools, models, or frameworks developed for client work"
+      ],
+      "angle_examples": [
+        "<Company> advises clients on <technical domain> and builds <tools/models> to do it."
+      ]
+    },
+    "restaurants": {
+      "label": "Restaurants / Food Service",
+      "work_types": [
+        "table service and kitchen operations",
+        "online ordering and delivery",
+        "reservations and guest flow",
+        "front-of-house and back-of-house coordination"
+      ],
+      "friction_signals": [
+        "third-party delivery commissions eating margin",
+        "orders taken by phone or in person only, no direct online ordering",
+        "no online reservations, or no-show/overbooking pain",
+        "ordering, reservations, and POS running as separate tools",
+        "order mix-ups and slow service from manual handoffs"
+      ],
+      "angle_examples": [
+        "Every order you route through a delivery app costs you a cut. Direct online ordering keeps that.",
+        "Your guests still call or walk up to order. They'd rather tap your site or a kiosk."
+      ]
+    },
+    "hospitality": {
+      "label": "Hospitality / Hotels / Resorts / Clubs",
+      "work_types": [
+        "food & beverage service across outlets",
+        "dining reservations and events",
+        "in-room and guest-facing ordering",
+        "front-desk and food-service coordination"
+      ],
+      "friction_signals": [
+        "multiple restaurants or outlets with no unified ordering/reservation system",
+        "guests ordering through third-party apps instead of direct",
+        "no-shows and manual reservation tracking",
+        "F&B running disconnected from the front desk and POS"
+      ],
+      "angle_examples": [
+        "Your outlets each run their own ordering. One system would put dining, room service, and reservations together.",
+        "Guests booking a table or ordering in-room should be one tap, not a phone call."
+      ]
+    },
+    "food_beverage": {
+      "label": "Food & Beverage / Catering / Breweries",
+      "work_types": [
+        "catering orders and event service",
+        "production and menu operations",
+        "direct online and wholesale ordering"
+      ],
+      "friction_signals": [
+        "catering and large orders taken manually by phone or form",
+        "no direct online ordering channel",
+        "commission-heavy third-party ordering"
+      ],
+      "angle_examples": [
+        "Catering orders still come in by phone or form. A direct ordering page would capture them faster.",
+        "You pay a cut on every app order. Direct ordering keeps the margin."
+      ]
+    },
+    "real_estate": {
+      "label": "Real Estate",
+      "work_types": [
+        "listing and selling homes",
+        "buyer and seller client service",
+        "market and neighbourhood knowledge"
+      ],
+      "friction_signals": [
+        "competing with every other agent and brokerage in the market",
+        "brand blends in — no memorable identity or video presence",
+        "listings that don't stand out without photos and video"
+      ],
+      "angle_examples": [
+        "You're competing with every agent in the city. A brand people remember is the edge.",
+        "Your listings deserve more than phone photos. Video makes them move."
+      ]
+    },
+    "health_wellness": {
+      "label": "Health, Wellness & Fitness",
+      "work_types": [
+        "fitness and training programs",
+        "wellness, physio, and personal care",
+        "member and client experience"
+      ],
+      "friction_signals": [
+        "a crowded fitness/wellness market where everyone sounds the same",
+        "no video or brand story to show what the experience actually feels like",
+        "relying on word of mouth instead of a memorable brand"
+      ],
+      "angle_examples": [
+        "What your members feel in a session is hard to put into a flyer. Video shows it.",
+        "Your results are the story. A brand video makes people feel them before they sign up."
+      ]
+    },
+    "automotive": {
+      "label": "Automotive / Repair",
+      "work_types": [
+        "vehicle repair and maintenance",
+        "performance and specialty work",
+        "parts and shop operations"
+      ],
+      "friction_signals": [
+        "competing with every shop in town on price alone",
+        "no brand identity beyond the sign out front",
+        "expertise that doesn't show through without video"
+      ],
+      "angle_examples": [
+        "Your shop's expertise is invisible until someone's in the bay. Video shows it.",
+        "You're more than a price. A brand that says so gets remembered."
+      ]
+    },
+    "medical_practice": {
+      "label": "Medical / Dental / Clinics",
+      "work_types": [
+        "patient care and exams",
+        "treatment and follow-up",
+        "trust and bedside manner"
+      ],
+      "friction_signals": [
+        "patients choosing a clinic on location or price, not trust",
+        "no video to show the faces and warmth behind the clinic",
+        "a brand that doesn't communicate care or approachability"
+      ],
+      "angle_examples": [
+        "Patients pick a clinic they trust. Video puts a face and a voice to that trust.",
+        "Your care is personal. A brand story makes that come through before the first visit."
+      ]
+    },
+    "nonprofit": {
+      "label": "Nonprofit / Community",
+      "work_types": [
+        "mission-driven programs and services",
+        "fundraising and donor relationships",
+        "community outreach and impact"
+      ],
+      "friction_signals": [
+        "impact that's hard to feel through a report or a page of text",
+        "competing for donor attention with a brand that doesn't move people",
+        "stories and outcomes that deserve to be seen and heard"
+      ],
+      "angle_examples": [
+        "Your impact lives in stories. A video or anthem makes people feel it and give.",
+        "Donors give to something that moves them. Your story deserves that treatment."
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# runtime state — archived profiles and tombstones are not source
+profiles/_expired/
+
+# python cache
+__pycache__/
+*.pyc
+
+# per-run artifacts are not committed (the sample fixture is kept as a reference)
+runs/*
+!runs/demo-sample/
+runs/.fork_watchdog_state.json
+
+# local secrets, never commit
+*.env

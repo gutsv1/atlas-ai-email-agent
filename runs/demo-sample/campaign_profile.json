@@ -1,0 +1,84 @@
+{
+  "$schema_note": "This is the per-run DYNAMIC config. Every field marked 'changes per client' is the only thing that differs between your 150 clients. The 7-stage engine is identical every run.",
+  "client_id": "slug used for the copy-history ledger at profiles/<client_id>.history.jsonl (matches the filename)",
+  "lifecycle": {
+    "created_at": "auto-set at profile creation (ISO-8601)",
+    "last_used": "auto-stamped at every run start (ISO-8601, null until first use)",
+    "expire_after_days": 180
+  },
+  "quirks": {
+    "notes": [
+      "durable guidance about THIS client's audience, tone, and how to talk to their buyers (added over time as you learn)"
+    ],
+    "dont": [
+      "hard avoid-list for this client's copy (name-drops, spellings, forbidden phrasings)"
+    ]
+  },
+  "copy_memory": {
+    "historical": [
+      {
+        "copy": "copy the client used before, human-fed",
+        "outcome": "worked|no_result|negative|null",
+        "note": null
+      }
+    ],
+    "templates": [
+      {
+        "copy": "template the client handed over",
+        "use": "keep_in_mind|inspiration|avoid",
+        "note": null
+      }
+    ]
+  },
+  "sender": {
+    "org_name": "Demo Agency",
+    "short_name": "Demo Agency",
+    "sign_off_name": null,
+    "voice": "plain, direct, consultant-like; no jargon; never salesy",
+    "program_gloss": "how to name the client's program/program once, for a lay reader (e.g. \"the R&D tax credit\") — never a bare acronym",
+    "program_short": "how to shorten it after first mention (e.g. \"the credit\")",
+    "work_types": "per-client work-type vocabulary: what the prospect's work actually looks like in this client's niche (e.g. 'table service and kitchen operations')",
+    "communication_style": "how THIS client's buyers want to read (e.g. 'short scannable lines' / 'bullet points' / 'short paragraphs') — honored in every email's shape",
+    "what_we_do": "We run managed outbound prospecting that turns a cold list into booked meetings.",
+    "who_we_are": "A team that writes and sends the outreach for you, so your people only talk to prospects who already said yes."
+  },
+  "audience": {
+    "description": "Each client's ideal buyers, across industries. This changes per client.",
+    "buyer_trigger": "What makes these buyers move: a known, recurring pain we can name in the first line.",
+    "industries": "any"
+  },
+  "research": {
+    "assessment": {},
+    "opportunity_prompt": "The sharpest angle relevant to this client's offer, grounded in what the lead's site actually says."
+  },
+  "offers": [
+    {
+      "id": "managed-outreach",
+      "internal_label": "Demo Agency Managed Outreach",
+      "proof_asset": "a sample outbound sequence written for your niche",
+      "deliverables": [
+        "Researched prospect list",
+        "Personalized multi-touch email sequence",
+        "Reply handling and meeting booking"
+      ],
+      "value_prop": "Your team stops cold-calling and only talks to buyers who already raised their hand.",
+      "who_its_for": "B2B teams that want a full outbound motion without hiring SDRs"
+    }
+  ],
+  "_routing_optional": "RARE multi-offer clients only — omit for single-offer (the normal case). When present: { rules: [ { offer: <id>, when: '<expr>' } ] }, first matching rule wins.",
+  "qc": {
+    "internal_names": [
+      "Demo Agency",
+      "Demo Agency Managed Outreach",
+      "Managed Outreach"
+    ],
+    "no_our_pricing": true,
+    "no_ad_spend_minimums": false
+  },
+  "output": {
+    "segment_column": "assigned_tier",
+    "research_columns": [
+      "business_type"
+    ]
+  }
+}

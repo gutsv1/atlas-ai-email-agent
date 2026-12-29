@@ -83,6 +83,17 @@ python3 resolve_client.py "Demo SaaS"   # client lookup used at intake -> demo-s
 python3 am_status.py                    # AM roster and run status as JSON
 ```
 
+## Tests: the failures it is built to stop
+
+`tests/test_email_checks.py` breaks a clean, fictional sequence one way at a time (formulaic subject, missing sign-off, crammed paragraph, em dash, internal name leak, over the word cap, the same opener across a batch) and checks that the gate rejects each one. No API key is needed.
+
+```bash
+pip install pytest
+pytest -q
+```
+
+The gate is mechanical and has a clear limit: a made-up fact that is well formatted passes it. One test states this on purpose. Catching that is the job of the LLM fact-check in stage 6, which these tests do not cover.
+
 ## Running it for real
 
 1. `pip install -r requirements.txt && python -m playwright install chromium`
